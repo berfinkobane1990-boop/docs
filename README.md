@@ -1,5 +1,4 @@
-https://github.com/ItIsMeCall911/Awesome-Telegram-OSINT/pull/18#pullrequestreview-3886301963# GitHub Docs <!-- omit in toc -->
-
+berfinkobane1990@gmail.com
 Welcome to GitHub Docs! GitHub’s documentation is open source, meaning anyone from inside or outside the company can contribute. For full contributing guidelines, visit our [contributing guide](https://docs.github.com/en/contributing).
 
 
